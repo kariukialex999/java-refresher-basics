@@ -12,6 +12,7 @@ public class TypeCasting {
         System.out.println(num);
 
         //type narrowing casting
+        //condensing
         int num2 = (int)(55.0f);
         System.out.println(num2);
 
