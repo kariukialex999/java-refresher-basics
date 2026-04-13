@@ -5,7 +5,7 @@ import java.util.Scanner;
 public class Main {
     public static void main(String[] args) {
 
-        //output in java basics
+        
         //System.out means the command line
         System.out.println("Lex");
 
